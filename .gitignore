@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# InsightFace and ONNX model caches
+.models/
+insightface_models/
+
+# Local face images contain biometric data
+faces/*
+!faces/.gitkeep
+
+# Editor and OS files
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
