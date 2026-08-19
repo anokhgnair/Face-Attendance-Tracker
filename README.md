@@ -7,7 +7,7 @@ A local face-recognition attendance tracker using OpenCV, InsightFace, and Mongo
 - Python 3.10 or newer
 - A working webcam
 - A MongoDB Atlas database and connection string
-- Windows users may need the Microsoft Visual C++ Redistributable for InsightFace dependencies
+- Windows users may need the Microsoft Visual C++ Redistributable for InsightFace dependencies 
 
 ## Setup
 
